@@ -1,0 +1,13 @@
+{
+  "name": "cortex-fork-e2e-fixture",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Minimal stand-in for Cortex-AI used to test Cortex Builder's fork flow.",
+  "scripts": {
+    "electron:dev": "echo 'fixture: no dev app'"
+  },
+  "build": {
+    "appId": "com.local.cortex",
+    "productName": "Cortex"
+  }
+}
